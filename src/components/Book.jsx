@@ -17,7 +17,7 @@ const Book = ({ book }) => {
         if (mountedRef.current) {
           setImg(image);
         }
-      }, 300);
+      },1000);
     };
     return () => {
       // When the component unmounts 
