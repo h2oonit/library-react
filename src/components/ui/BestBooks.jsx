@@ -9,7 +9,7 @@ const BestBooks = ({ id }) => {
 
 				.filter((book) => {
 					if (id) {
-						return book.rating === 5 && book.id != id;
+						return book.rating === 5 && book.id !== id;
 					}
 
 					return book.rating === 5;
